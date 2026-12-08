@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEWIND CUP — 7-a-side cup football</title>
+<meta name="description" content="Three 2-minute cup ties: pass, through-ball, charged shots, pressing AI and diving keepers.">
+<style>
+  html, body { margin: 0; padding: 0; background: #052e3d; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(1280px, 100vw); height: auto; display: block;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55); border-radius: 6px;
+    background: #2fa84f; cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Tidewind Cup soccer game"></canvas>
+<script src="src/tide-config.js"></script>
+<script src="src/tide-input.js"></script>
+<script src="src/tide-audio.js"></script>
+<script src="src/tide-ai.js"></script>
+<script src="src/tide-world.js"></script>
+<script src="src/tide-render.js"></script>
+<script src="src/tide-main.js"></script>
+</body>
+</html>
