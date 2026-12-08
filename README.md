@@ -1,8 +1,8 @@
 # soccer-game-makefun
 
 [![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/xomgenit/soccer-game-makefun/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/xomgenit/soccer-game-makefun/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/xomgenit/soccer-game-makefun/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/xomgenit/soccer-game-makefun/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 **TIDEWIND CUP** — a complete 7-a-side cup football game in the browser. Three
 2-minute cup ties (quarter-final, semi-final, final) against Gullport,
